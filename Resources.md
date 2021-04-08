@@ -1,0 +1,20 @@
+## **Bitcoin API**
+
+* [Bitcoin API tutorial](https://codeburst.io/how-i-built-an-interactive-30-day-bitcoin-price-graph-with-react-and-an-api-6fe551c2ab1d)
+
+## **MVC**
+
+* [MVC example for a Twitter feed API](https://www.tkglaser.net/a-simple-twitter-feed-in-mvc-4-using/)
+* [PyQt MVC example](https://github.com/jacquetc/Py3-PyQt5-MVC)
+* [PyQt MVC tutorial](https://www.learnpyqt.com/tutorials/modelview-architecture/)
+
+## **PyQt**
+
+* [PyQt tutorial + MVC example](https://realpython.com/python-pyqt-gui-calculator/)
+* [PyQt tutorial links](https://wiki.python.org/moin/PyQt/Tutorials)
+* [PyQt example project](https://github.com/qutebrowser/qutebrowser)
+
+## **Twitter Sentiment Analysis**
+
+* [Tutorial series from start to finish](https://towardsdatascience.com/real-time-twitter-sentiment-analysis-for-brand-improvement-and-topic-tracking-chapter-1-3-e02f7652d8ff)
+* [Tweet streaming tutorials](https://pythonprogramming.net/twitter-stream-sentiment-analysis-python/)
