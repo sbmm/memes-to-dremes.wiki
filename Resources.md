@@ -13,6 +13,7 @@
 * [PyQt tutorial + MVC example](https://realpython.com/python-pyqt-gui-calculator/)
 * [PyQt tutorial links](https://wiki.python.org/moin/PyQt/Tutorials)
 * [PyQt example project](https://github.com/qutebrowser/qutebrowser)
+* [PyQt coding style guideline](http://bitesofcode.blogspot.com/2011/10/pyqt-coding-style-guidelines.html)
 
 ## **Twitter Sentiment Analysis**
 
