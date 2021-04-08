@@ -14,6 +14,7 @@
 * [PyQt tutorial links](https://wiki.python.org/moin/PyQt/Tutorials)
 * [PyQt example project](https://github.com/qutebrowser/qutebrowser)
 * [PyQt coding style guideline](http://bitesofcode.blogspot.com/2011/10/pyqt-coding-style-guidelines.html)
+* [Qt docs](https://doc.qt.io/qt-5/index.html)
 
 ## **Twitter Sentiment Analysis**
 
