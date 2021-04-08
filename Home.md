@@ -4,4 +4,4 @@ Access the project plan [here](https://docs.google.com/document/d/1cuihWZioCp8zE
 
 Check out PR workflow guide [here](https://github.com/sbmm/memes-to-dremes/wiki/PR-Guide)
 
-Find extra learning resources [here](https://github.com/sbmm/memes-to-dremes/wiki/resources)
+Find extra learning resources [here](https://github.com/sbmm/memes-to-dremes/wiki/Resources)
