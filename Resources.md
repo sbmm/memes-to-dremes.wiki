@@ -7,6 +7,7 @@
 * [MVC example for a Twitter feed API](https://www.tkglaser.net/a-simple-twitter-feed-in-mvc-4-using/)
 * [PyQt MVC example](https://github.com/jacquetc/Py3-PyQt5-MVC)
 * [PyQt MVC tutorial](https://www.learnpyqt.com/tutorials/modelview-architecture/)
+* [PyQt MVC template](https://stackoverflow.com/questions/26698628/mvc-design-with-qt-designer-and-pyqt-pyside)
 
 ## **PyQt**
 
@@ -15,6 +16,8 @@
 * [PyQt example project](https://github.com/qutebrowser/qutebrowser)
 * [PyQt coding style guideline](http://bitesofcode.blogspot.com/2011/10/pyqt-coding-style-guidelines.html)
 * [Qt docs](https://doc.qt.io/qt-5/index.html)
+* [Qt Designer tutorial for Python](https://www.badprog.com/python-3-pyside2-setting-up-and-using-qt-designer)
+* [PySide signals](https://forum.qt.io/topic/101616/pyside2-qtcore-signal-object-has-no-attribute-emit/10)
 
 ## **Twitter Sentiment Analysis**
 
