@@ -14,4 +14,9 @@ Before submitting a pull request, you will need to push your changes to your own
 * `git merge {your feature branch}`
 * `git push origin main`
 
-If you're unlucky, you may end up with a merge conflict. That means someone else has also edited one of the files you are about to push. To resolve a merge conflict, you can check out the following link: https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests/merging-an-upstream-repository-into-your-fork
+If you're unlucky, you may end up with a merge conflict. That means someone else has also edited one of the files you are about to push. To resolve a merge conflict, you can check out the following link: https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests/merging-an-upstream-repository-into-your-fork.
+
+Here's another nice tutorial:
+
+[How to configure remote](https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests/configuring-a-remote-for-a-fork)
+[How to update a fork from remote](https://medium.com/@sahoosunilkumar/how-to-update-a-fork-in-git-95a7daadc14e)
